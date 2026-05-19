@@ -86,7 +86,7 @@ JWT_SECRET=mysecretkey
 
 ## Developed By
 
-Gayathri Mocharla
+Samhitha Moparthi
 
 B.Tech IT Student
 
